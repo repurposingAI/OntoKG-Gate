@@ -150,22 +150,3 @@ results/<experiment_name>/
 ├── <dataset>_<split>_summary.json
 └── ols_ontology_cache.json
 ```
-
-The prediction file records:
-
-- question identifier;
-- predicted answer;
-- gold answer;
-- correctness;
-- score for each option letter;
-- SPARQL seed entities;
-- selected KG triples;
-- OLS blocks;
-- OG-RAG hyperedges;
-- gate decisions;
-- G-Retriever subgraph details;
-- few-shot demonstration identifiers.
-
-The summary file records accuracy, failures, configuration, and component-level diagnostics.
-
----
