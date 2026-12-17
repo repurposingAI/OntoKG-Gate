@@ -1,0 +1,12 @@
+{
+  "config": {
+    "data_dir": ".",
+    "output_dir": "results/test/qa4mre/full",
+    "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+    "main_device": "cuda:0",
+    "embed_model": "sentence-transformers/all-mpnet-base-v2",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "n": 35,
+  "accuracy": 0.8571428571428571
+}
